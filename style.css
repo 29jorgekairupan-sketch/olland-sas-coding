@@ -1,0 +1,122 @@
+/* --- Tema Warna: Hitam, Merah, Putih --- */
+:root {
+    --primary-color: #e30a13; /* Merah menyala */
+    --secondary-color: #1a1a1a; /* Hitam pekat */
+    --text-color: #333;
+    --light-bg: #f4f4f4;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Roboto Condensed', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: var(--secondary-color);
+    color: var(--white);
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: 4px solid var(--primary-color);
+}
+
+header h1 {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 2px;
+}
+
+header p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--secondary-color);
+    margin-top: 30px;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+}
+
+/* --- Styling Tabel Pemesanan --- */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: var(--white);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+thead th {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-transform: uppercase;
+}
+
+/* Input jumlah */
+.quantity {
+    width: 60px;
+    padding: 5px;
+    font-family: inherit;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Total di setiap baris dan grand total */
+.row-total, #grand-total {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+tfoot td {
+    background-color: var(--light-bg);
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Tombol Pesan Sekarang */
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+    font-family: inherit;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #a8070d;
+}
+
+footer {
+    background: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
